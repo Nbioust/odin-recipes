@@ -1,0 +1,1 @@
+The project that im working on will show different recipes, and will help me with my html skills, and git skills. By making a website using headers, paragraphs and images
